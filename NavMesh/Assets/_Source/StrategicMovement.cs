@@ -4,7 +4,7 @@ using System.Collections.Generic;
 
 public class StrategicMovement : MonoBehaviour
 {
-    [SerializeField] private List<Transform> waypoints; // Список точек для перемещения
+    [SerializeField] private List<Transform> waypoints;
     [SerializeField] private Transform enemy;
     [SerializeField] private Transform coverPoint;
     [SerializeField] private float health = 100f;
